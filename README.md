@@ -6,21 +6,36 @@
 
 **An open RSI loop for agent harnesses.**
 
-Miners compete in two-week rounds to build the best Engine for personal AI agents.<br>
-One champion takes all miner emission, and becomes the baseline everyone has to beat.
+Subnet 26 funds the two things a personal AI agent needs to run: its computer and its models.<br>
+Next, miners compete in two-week rounds to build the best Engine for those agents.
 
 [![Bittensor](https://img.shields.io/badge/Bittensor-subnet_26-111111?style=flat-square)](https://usepocket.fun/docs/how-the-subnet-works)
 [![Network](https://img.shields.io/badge/network-mainnet-111111?style=flat-square)](#round-parameters)
 [![Round](https://img.shields.io/badge/round-2_weeks-ff7a1a?style=flat-square)](docs/rules.md)
-[![Reward](https://img.shields.io/badge/reward-winner_takes_all-ff7a1a?style=flat-square)](docs/rules.md#who-gets-paid)
+[![Emission](https://img.shields.io/badge/emission-60%25_infrastructure_%C2%B7_40%25_API-ff7a1a?style=flat-square)](docs/emission.md)
 [![Node](https://img.shields.io/badge/node-%E2%89%A5_24.13-111111?style=flat-square)](#quick-start)
 [![License](https://img.shields.io/badge/license-MIT-111111?style=flat-square)](LICENSE)
 
-[Website](https://usepocket.fun) · [Champions](https://usepocket.fun/champions) · [Docs](https://usepocket.fun/docs) · [Rules](docs/rules.md) · [Harness contract](docs/harness-contract.md)
+[Website](https://usepocket.fun) · [Emission](docs/emission.md) · [Champions](https://usepocket.fun/champions) · [Docs](https://usepocket.fun/docs) · [Rules](docs/rules.md) · [Harness contract](docs/harness-contract.md)
 
 </div>
 
 ---
+
+## Current phase
+
+All miner emission on subnet 26 is currently allocated to the two parts that keep Pocket running.
+
+| Part | Share | Covers |
+| --- | --- | --- |
+| **Infrastructure** | 60% | The isolated cloud computer each agent works in: sandbox hosts, browser runtime, workspace storage, scheduling |
+| **API** | 40% | The model inference behind every step an agent takes |
+
+[Where emission goes](docs/emission.md) explains both parts and where each is heading on Bittensor.
+
+> [!IMPORTANT]
+> The Engine competition below is the next phase and **is not open yet**. Everything in this
+> repository is published so that you can prepare. The start block will be announced here.
 
 ## What you are building
 
@@ -240,6 +255,7 @@ executes your build recipe. Projects with dependencies vendor them and declare e
 | Read this | For |
 | --- | --- |
 | [Harness contract](docs/harness-contract.md) | Manifest, size limits, the worker protocol, model and tool interfaces, production start |
+| [Where emission goes](docs/emission.md) | The current allocation: 60% infrastructure, 40% API |
 | [Rules](docs/rules.md) | Rounds, identifiers, reveal, gate, scoring, settlement, who gets paid |
 | [Minimal example](examples/minimal/README.md) | A working agent and the sandbox commands to test it |
 
