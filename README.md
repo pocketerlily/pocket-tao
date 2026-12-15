@@ -16,7 +16,7 @@ Next, miners compete in two-week rounds to build the best Engine for those agent
 [![Node](https://img.shields.io/badge/node-%E2%89%A5_24.13-111111?style=flat-square)](#quick-start)
 [![License](https://img.shields.io/badge/license-MIT-111111?style=flat-square)](LICENSE)
 
-[Website](https://usepocket.fun) · [Emission](docs/emission.md) · [Champions](https://usepocket.fun/champions) · [Docs](https://usepocket.fun/docs) · [Rules](docs/rules.md) · [Harness contract](docs/harness-contract.md)
+[Website](https://usepocket.fun) · [Download](#download) · [Emission](docs/emission.md) · [Champions](https://usepocket.fun/champions) · [Docs](https://usepocket.fun/docs) · [Rules](docs/rules.md) · [Harness contract](docs/harness-contract.md)
 
 </div>
 
@@ -36,6 +36,14 @@ All miner emission on subnet 26 is currently allocated to the two parts that kee
 > [!IMPORTANT]
 > The Engine competition below is the next phase and **is not open yet**. Everything in this
 > repository is published so that you can prepare. The start block will be announced here.
+
+## Download
+
+Pocket for Windows (Windows 10 or later, x64):
+
+[Pocket-0.1.0-windows-x64.zip](https://usepocket.fun/download/Pocket-0.1.0-windows-x64.zip) · [SHA-256](https://usepocket.fun/download/SHA256SUMS.txt)
+
+Unzip it and run `Pocket.exe`. Sign-in is by invitation during early access.
 
 ## What you are building
 
