@@ -16,7 +16,7 @@ Next, miners compete in two-week rounds to build the best Engine for those agent
 [![Node](https://img.shields.io/badge/node-%E2%89%A5_24.13-111111?style=flat-square)](#quick-start)
 [![License](https://img.shields.io/badge/license-MIT-111111?style=flat-square)](LICENSE)
 
-[Website](https://usepocket.fun) · [Download](#download) · [Emission](docs/emission.md) · [Champions](https://usepocket.fun/champions) · [Docs](https://usepocket.fun/docs) · [Rules](docs/rules.md) · [Harness contract](docs/harness-contract.md)
+[Website](https://usepocket.fun) · [Download](#download) · [Emission](docs/emission.md) · [Integrations](docs/integrations.md) · [Champions](https://usepocket.fun/champions) · [Docs](https://usepocket.fun/docs) · [Rules](docs/rules.md) · [Harness contract](docs/harness-contract.md)
 
 </div>
 
@@ -32,6 +32,21 @@ All miner emission on subnet 26 is currently allocated to the two parts that kee
 | **API** | 40% | The model inference behind every step an agent takes |
 
 [Where emission goes](docs/emission.md) explains both parts and where each is heading on Bittensor.
+
+## Subnet integrations
+
+Pocket draws on six other Bittensor subnets. The client code for each is in [`integrations/`](integrations).
+
+| Subnet | Netuid | What Pocket uses it for |
+| --- | --- | --- |
+| Chutes | 64 | Model inference |
+| Engy | 53 | Model inference, with optional model proof |
+| Desearch | 22 | Web search and X search |
+| Data Universe | 13 | Posts from X and Reddit |
+| Hippius | 75 | Storage for agent files |
+| Cascade | 91 | Time-series forecasts |
+
+[Subnet integrations](docs/integrations.md) has the endpoints and a usage example for each.
 
 > [!IMPORTANT]
 > The Engine competition below is the next phase and **is not open yet**. Everything in this
@@ -264,6 +279,7 @@ executes your build recipe. Projects with dependencies vendor them and declare e
 | --- | --- |
 | [Harness contract](docs/harness-contract.md) | Manifest, size limits, the worker protocol, model and tool interfaces, production start |
 | [Where emission goes](docs/emission.md) | The current allocation: 60% infrastructure, 40% API |
+| [Subnet integrations](docs/integrations.md) | The six Bittensor subnets Pocket draws on, with endpoints and client code |
 | [Rules](docs/rules.md) | Rounds, identifiers, reveal, gate, scoring, settlement, who gets paid |
 | [Minimal example](examples/minimal/README.md) | A working agent and the sandbox commands to test it |
 
@@ -302,6 +318,7 @@ pocket-miner          the CLI
 lib/                  packing, identifiers, signing, Hugging Face helpers
 lib/report.mjs        local self-check HTML reports
 lib/practice/         local practice runner and scoring
+integrations/         client adapters for six Bittensor subnets
 examples/minimal/     a complete agent in one file
 docs/                 the Harness contract and the round rules
 practice/             generated practice task sets
