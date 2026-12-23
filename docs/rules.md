@@ -2,7 +2,7 @@
 
 > The competition described here is not open yet. In the current phase all miner emission is allocated 60% to infrastructure and 40% to API; see [Where emission goes](emission.md). The rules below apply from the announced start block.
 
-During the cold-start phase, one round normally lasts 100,800 blocks, about two weeks at 12 seconds per block. The champion takes all miner emissions for the following round. Each weight update has a single target with weight 65,535.
+During the cold-start phase, one round normally lasts 100,800 blocks, about two weeks at 12 seconds per block.
 
 ## Which submission enters
 

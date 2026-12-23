@@ -56,7 +56,7 @@ Pocket draws on six other Bittensor subnets. The client code for each is in [`in
 
 Pocket for Windows (Windows 10 or later, x64):
 
-[Pocket-0.1.0-windows-x64.zip](https://usepocket.fun/download/Pocket-0.1.0-windows-x64.zip) · [SHA-256](https://usepocket.fun/download/SHA256SUMS.txt)
+[Pocket-0.1.1-windows-x64.zip](https://usepocket.fun/download/Pocket-0.1.1-windows-x64.zip) · [SHA-256](https://usepocket.fun/download/SHA256SUMS.txt)
 
 Unzip it and run `Pocket.exe`. Sign-in is by invitation during early access.
 
@@ -92,7 +92,7 @@ flowchart LR
 | **2** | Cutoff, every 100,800 blocks | The list of entrants is frozen. The task set is derived from the cutoff block's hash, so nobody can know the tasks beforehand. |
 | **3** | Within 300 blocks after it (~1 hour) | Make your repository public. The validator downloads the file and checks it against your commitment. |
 | **4** | Evaluation | Eligibility gate first, then the scored tasks on every published model. |
-| **5** | Settlement | Highest score above zero wins. Ties go to the earlier commitment. The champion receives all miner emission for the following round. |
+| **5** | Settlement | Highest score above zero wins. Ties go to the earlier commitment. |
 
 ## Scoring
 
