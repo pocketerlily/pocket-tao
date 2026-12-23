@@ -54,11 +54,15 @@ Pocket draws on six other Bittensor subnets. The client code for each is in [`in
 
 ## Download
 
-Pocket for Windows (Windows 10 or later, x64):
+| Platform | File |
+|---|---|
+| Windows 10 or later, x64 | [Pocket-0.1.1-windows-x64.zip](https://usepocket.fun/download/Pocket-0.1.1-windows-x64.zip) |
+| macOS, Apple silicon | [Pocket-0.1.1-arm64.dmg](https://usepocket.fun/download/Pocket-0.1.1-arm64.dmg) |
+| macOS, Intel | [Pocket-0.1.1.dmg](https://usepocket.fun/download/Pocket-0.1.1.dmg) |
 
-[Pocket-0.1.1-windows-x64.zip](https://usepocket.fun/download/Pocket-0.1.1-windows-x64.zip) · [SHA-256](https://usepocket.fun/download/SHA256SUMS.txt)
+[SHA-256](https://usepocket.fun/download/SHA256SUMS.txt) · [GitHub release](https://github.com/pocketerlily/pocket-tao/releases/tag/desktop-v0.1.1)
 
-Unzip it and run `Pocket.exe`. Sign-in is by invitation during early access.
+On Windows, unzip it and run `Pocket.exe`. Sign-in is by invitation during early access.
 
 ## What you are building
 
