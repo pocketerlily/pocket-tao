@@ -62,7 +62,7 @@ Pocket draws on six other Bittensor subnets. The client code for each is in [`in
 
 [SHA-256](https://usepocket.fun/download/SHA256SUMS.txt) · [GitHub release](https://github.com/pocketerlily/pocket-tao/releases/tag/desktop-v0.1.1)
 
-On Windows, unzip it and run `Pocket.exe`. Sign-in is by invitation during early access.
+On Windows, unzip it and run `Pocket.exe`.
 
 ## What you are building
 
